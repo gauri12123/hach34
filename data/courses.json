@@ -1,0 +1,20 @@
+[
+  {
+    "course": "B.Tech",
+    "departments": [
+      {
+        "name": "Computer Science",
+        "semesters": [
+          { "semester": 1, "subjects": ["Mathematics I", "Physics", "Programming Fundamentals"] },
+          { "semester": 3, "subjects": ["Data Structures", "Discrete Mathematics", "Computer Architecture"] }
+        ]
+      }
+    ]
+  },
+  {
+    "course": "B.Com",
+    "departments": [
+      { "name": "Commerce", "semesters": [ { "semester": 1, "subjects": ["Accounting I", "Economics I"] } ] }
+    ]
+  }
+]

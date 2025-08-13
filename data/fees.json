@@ -1,0 +1,5 @@
+[
+  { "department": "Computer Science", "tuition": 50000, "lab": 5000, "exam": 2000, "concessionApprovalByHOD": false },
+  { "department": "Mechanical Engineering", "tuition": 48000, "lab": 6000, "exam": 2000, "concessionApprovalByHOD": false },
+  { "department": "Commerce", "tuition": 30000, "lab": 0, "exam": 1500, "concessionApprovalByHOD": false }
+]

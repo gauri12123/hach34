@@ -1,0 +1,5 @@
+[
+  { "name": "Computer Science", "hod": "Henry HOD", "studentStrength": 420 },
+  { "name": "Mechanical Engineering", "hod": null, "studentStrength": 360 },
+  { "name": "Commerce", "hod": null, "studentStrength": 280 }
+]

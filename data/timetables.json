@@ -1,0 +1,4 @@
+[
+  { "department": "Computer Science", "semester": 3, "day": "Mon", "time": "10:00", "subject": "Data Structures", "facultyName": "Fiona Faculty" },
+  { "department": "Computer Science", "semester": 3, "day": "Wed", "time": "12:00", "subject": "Algorithms", "facultyName": "Fiona Faculty" }
+]

@@ -1,0 +1,4 @@
+[
+  { "isbn": "9780131103627", "title": "The C Programming Language", "author": "Kernighan & Ritchie", "available": true },
+  { "isbn": "9780262033848", "title": "Introduction to Algorithms", "author": "CLRS", "available": false }
+]

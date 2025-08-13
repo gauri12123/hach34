@@ -1,0 +1,4 @@
+[
+  { "name": "Fiona Faculty", "department": "Computer Science", "subjects": ["Data Structures", "Algorithms"] },
+  { "name": "John Doe", "department": "Mechanical Engineering", "subjects": ["Thermodynamics"] }
+]

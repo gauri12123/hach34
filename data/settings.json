@@ -1,0 +1,7 @@
+{
+  "instituteName": "Ultimate Smart College",
+  "academicYear": "2024-25",
+  "enableOnlinePayments": true,
+  "paymentGateway": "Razorpay",
+  "notifications": { "email": true, "sms": false, "push": true }
+}

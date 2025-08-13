@@ -1,0 +1,57 @@
+[
+  {
+    "id": "1",
+    "name": "Alice Admin",
+    "role": "Admin",
+    "department": null,
+    "uniqueCodePlain": "admin123"
+  },
+  {
+    "id": "2",
+    "name": "Henry HOD",
+    "role": "HOD",
+    "department": "Computer Science",
+    "uniqueCodePlain": "hod123"
+  },
+  {
+    "id": "3",
+    "name": "Fiona Faculty",
+    "role": "Faculty",
+    "department": "Computer Science",
+    "uniqueCodePlain": "faculty123"
+  },
+  {
+    "id": "4",
+    "name": "Sam Student",
+    "role": "Student",
+    "department": "Computer Science",
+    "semester": 3,
+    "rollNumber": "CS-2023-045",
+    "fee_status": "Partially Paid",
+    "caste_category": "OBC",
+    "is_open_category": false,
+    "uniqueCodePlain": "student123"
+  },
+  {
+    "id": "5",
+    "name": "Paula Parent",
+    "role": "Parent",
+    "department": null,
+    "childRollNumber": "CS-2023-045",
+    "uniqueCodePlain": "parent123"
+  },
+  {
+    "id": "6",
+    "name": "Larry Librarian",
+    "role": "Librarian",
+    "department": "Library",
+    "uniqueCodePlain": "librarian123"
+  },
+  {
+    "id": "7",
+    "name": "Peter Placement",
+    "role": "PlacementOfficer",
+    "department": "Training & Placement",
+    "uniqueCodePlain": "placement123"
+  }
+]

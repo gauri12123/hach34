@@ -1,0 +1,4 @@
+[
+  { "id": 1, "title": "Holiday Notice", "message": "College will remain closed on Friday.", "audience": "All" },
+  { "id": 2, "title": "CS Dept Meeting", "message": "Meeting at 3 PM for CS Faculty.", "audience": "Faculty:Computer Science" }
+]
